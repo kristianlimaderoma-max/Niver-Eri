@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Um presente te espera</title>
+<link href="https://fonts.googleapis.com/css2?family=Permanent+Marker&family=Patrick+Hand&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- filtros e desenhos reutilizáveis -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <filter id="rabisco" x="-5%" y="-5%" width="110%" height="110%">
+    <feTurbulence type="fractalNoise" baseFrequency=".035" numOctaves="2" seed="7" result="r"/>
+    <feDisplacementMap in="SourceGraphic" in2="r" scale="5"/>
+  </filter>
+</svg>
+
+<main>
+
+  <section id="espera" class="fase ativa">
+    <div class="painel">
+      <h1 id="titulo-espera"></h1>
+      <p class="suave" id="sub-espera"></p>
+      <div class="relogio" role="timer" aria-live="off">
+        <div class="bloco"><b id="d">0</b><span>dias</span></div>
+        <div class="bloco"><b id="h">00</b><span>horas</span></div>
+        <div class="bloco"><b id="m">00</b><span>min</span></div>
+        <div class="bloco"><b id="s">00</b><span>seg</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="enigma" class="fase">
+    <div class="painel">
+      <p class="legenda" id="titulo-enigma"></p>
+      <p class="suave">Responda para abrir o seu presente.</p>
+      <p class="balao" id="texto-enigma"></p>
+      <div class="resp">
+        <input id="resposta" type="text" autocomplete="off" aria-label="Sua resposta" placeholder="Sua resposta">
+        <button id="enviar" type="button">Responder</button>
+      </div>
+      <p class="erro" id="erro" role="status"></p>
+    </div>
+  </section>
+
+  <section id="premio" class="fase">
+    <div class="painel">
+      <h1 id="titulo-premio"></h1>
+      <p id="msg-premio"></p>
+      <div class="chave" id="chave"></div>
+      <button id="copiar" type="button">Copiar chave</button>
+      <p class="suave" id="como"></p>
+    </div>
+  </section>
+
+</main>
+
+<div id="ofuscar" aria-hidden="true" hidden></div>
+<p id="dica" class="dica" hidden></p>
+<div id="brilho" class="brilho" hidden>
+  <label for="claridade">Claridade da tela</label>
+  <input id="claridade" class="faixa" type="range" min="0" max="100" step="1" value="95">
+  <div class="pontas"><span>mais escuro</span><span>mais claro</span></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
