@@ -19,7 +19,7 @@ const CONFIG = {
 
   tituloPremio: "Feliz aniversário!",
   mensagem:     "Espero que tenha dado muito bom no seu TCC para que você possa aproveitar meu presente.",
-  chave:        "XXXXX-XXXXX-XXXXX",           // ← coloque a chave da Steam aqui
+  chave:        "6HD2I-C0ZMR-A6K0N",           // ← coloque a chave da Steam aqui
   comoResgatar: "Na Steam: Jogos → Ativar um produto na Steam → cole a chave."
 };
 /* ========================================================= */
